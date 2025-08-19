@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "WhatsApp Automation Extension",
+  "version": "1.0.0",
+  "description": "Chrome extension that integrates with FastChat Dashboard for token management",
+  
+  "permissions": [
+    "tabs",
+    "storage",
+    "activeTab"
+  ],
+  
+  "host_permissions": [
+    "http://localhost:5174/*",
+    "https://your-frontend-domain.com/*"
+  ],
+  
+  "background": {
+    "service_worker": "background.js"
+  },
+  
+  "content_scripts": [
+    {
+      "matches": ["http://localhost:5174/*", "https://your-frontend-domain.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "WhatsApp Automation"
+  }
+}
