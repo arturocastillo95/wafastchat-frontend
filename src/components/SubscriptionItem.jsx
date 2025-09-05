@@ -204,7 +204,7 @@ export default function SubscriptionItem({ subscription, onEdit, onDeleted }) {
       </div>
       <div className="text-sm text-[#5a6b7d] mt-3 pt-3 border-t border-[#e5e7eb]">
         <div className="flex justify-between items-center">
-          <p>Expires: {subscription.expires}</p>
+          <p>Renews: {subscription.expires}</p>
           <p className="text-xs">
             {subscription.usedWhatsappNumbers}/{subscription.maxWhatsappNumbers} numbers used
           </p>
@@ -212,9 +212,9 @@ export default function SubscriptionItem({ subscription, onEdit, onDeleted }) {
         {!hasNumber && (
           <p className="text-amber-600 text-xs mt-2">Configure a WhatsApp number to start using this license</p>
         )}
-        {subscription.lastUsedAt && (
+        {/* {subscription.lastUsedAt && (
           <p className="text-xs mt-1">Last used: {new Date(subscription.lastUsedAt).toLocaleDateString()}</p>
-        )}
+        )} */}
       </div>
       <div className="flex items-center justify-between mt-4 pt-3 border-t border-[#e5e7eb]">
         <button
